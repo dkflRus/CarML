@@ -18,60 +18,60 @@ The system covers the full analytics pipeline: data ingestion, cleaning, feature
  
 ✨ Key Features
  
-· Predictive modelling – forecasts repair dates and types (e.g., “oil change”, “brake pad replacement”).
-· White‑box transparency – uses interpretable models so that maintenance staff can trust and verify the recommendations.
-· Full data pipeline – from raw telematics (mileage, error codes, driving behaviour) to cleaned, feature‑rich datasets.
-· Hyperparameter optimisation – employs Optuna to automatically tune model parameters for best performance.
-· Interactive dashboard – built with Streamlit (or similar) to visualise fleet health, highlight at‑risk vehicles, and support management decisions.
-· REA integration – outputs predictions in a format that can be consumed by REA Extensions, feeding directly into a maintenance schedule.
+- Predictive modelling – forecasts repair dates and types (e.g., “oil change”, “brake pad replacement”).
+- White‑box transparency – uses interpretable models so that maintenance staff can trust and verify the recommendations.
+- Full data pipeline – from raw telematics (mileage, error codes, driving behaviour) to cleaned, feature‑rich datasets.
+- Hyperparameter optimisation – employs Optuna to automatically tune model parameters for best performance.
+- Interactive dashboard – built with Streamlit (or similar) to visualise fleet health, highlight at‑risk vehicles, and support management decisions.
+- REA integration – outputs predictions in a format that can be consumed by REA Extensions, feeding directly into a maintenance schedule.
  
 ---
  
 🛠️ Technologies Used
  
-· Python 3.8+ – primary language.
-· pandas, numpy – data manipulation and analysis.
-· scikit‑learn – machine learning models (RandomForestRegressor/Classifier, decision trees).
-· Optuna – hyperparameter optimisation.
-· Streamlit – interactive dashboard for visualisation.
-· Jupyter Notebook – exploratory data analysis and prototyping.
-· Git – version control.
+- Python 3.8+ – primary language.
+- pandas, numpy – data manipulation and analysis.
+- scikit‑learn – machine learning models (RandomForestRegressor/Classifier, decision trees).
+- Optuna – hyperparameter optimisation.
+- Streamlit – interactive dashboard for visualisation.
+- Jupyter Notebook – exploratory data analysis and prototyping.
+- Git – version control.
  
 ---
  
 📊 Data Pipeline & Methodology
  
 1. Data Acquisition
-   · Simulated or real telematics data (mileage, engine hours, fault codes, driving style metrics, environmental conditions).
-   · Historical repair records (dates, types, costs).
+   - Simulated or real telematics data (mileage, engine hours, fault codes, driving style metrics, environmental conditions).
+   - Historical repair records (dates, types, costs).
 2. Preprocessing & Cleaning
-   · Handle missing values, outliers.
-   · Normalise/standardise numerical features.
-   · Convert categorical data (e.g., error codes) using tokenisation or one‑hot encoding.
+   - Handle missing values, outliers.
+   - Normalise/standardise numerical features.
+   - Convert categorical data (e.g., error codes) using tokenisation or one‑hot encoding.
 3. Feature Engineering
-   · Create derived features: average trip length, braking intensity index, engine load patterns, time since last repair, etc.
-   · Incorporate domain knowledge about wear‑and‑tear.
+   - Create derived features: average trip length, braking intensity index, engine load patterns, time since last repair, etc.
+   - Incorporate domain knowledge about wear‑and‑tear.
 4. Model Training
-   · Split data into train/validation/test sets.
-   · Train multiple models (decision trees, random forests) with white‑box interpretability.
-   · Use Optuna to optimise hyperparameters (max depth, number of estimators, etc.).
-   · Evaluate performance (MAE, RMSE for regression; accuracy, F1 for classification).
+   - Split data into train/validation/test sets.
+   - Train multiple models (decision trees, random forests) with white‑box interpretability.
+   - Use Optuna to optimise hyperparameters (max depth, number of estimators, etc.).
+   - Evaluate performance (MAE, RMSE for regression; accuracy, F1 for classification).
 5. Prediction & Explanation
-   · For each vehicle, the model outputs estimated repair dates and descriptions.
-   · Feature importance and decision paths are visualised to explain why a repair is predicted.
+   - For each vehicle, the model outputs estimated repair dates and descriptions.
+   - Feature importance and decision paths are visualised to explain why a repair is predicted.
 6. Dashboard & Integration
-   · Streamlit dashboard shows fleet overview, predicted repairs, and risk alerts.
-   · Predictions are exported as JSON/CSV and can be fed into REA via a custom Extension.
+   - Streamlit dashboard shows fleet overview, predicted repairs, and risk alerts.
+   - Predictions are exported as JSON/CSV and can be fed into REA via a custom Extension.
  
 ---
  
 🧠 What I Learned & Achieved
  
-· End‑to‑end ML workflow – from raw data to deployable predictions.
-· Interpretable AI – understanding and implementing white‑box models is crucial for real‑world acceptance.
-· Optimisation techniques – hyperparameter tuning significantly improved model accuracy.
-· Integration skills – bridging an ML system with a scheduling framework (REA) taught me how to build modular, composable software.
-· Domain knowledge – learning about vehicle telematics and maintenance cycles gave me insight into practical engineering problems.
+- End‑to‑end ML workflow – from raw data to deployable predictions.
+- Interpretable AI – understanding and implementing white‑box models is crucial for real‑world acceptance.
+- Optimisation techniques – hyperparameter tuning significantly improved model accuracy.
+- Integration skills – bridging an ML system with a scheduling framework (REA) taught me how to build modular, composable software.
+- Domain knowledge – learning about vehicle telematics and maintenance cycles gave me insight into practical engineering problems.
  
 ---
  
@@ -79,9 +79,9 @@ The system covers the full analytics pipeline: data ingestion, cleaning, feature
  
 One of the most powerful aspects of CarML is its ability to plug into the REA ecosystem:
  
-· A dedicated Extension reads CarML’s predictions.
-· A custom App converts these predictions into EventTable entries (with start/stop times).
-· A Render displays the resulting maintenance calendar alongside other planned events.
+- A dedicated Extension reads CarML’s predictions.
+- A custom App converts these predictions into EventTable entries (with start/stop times).
+- A Render displays the resulting maintenance calendar alongside other planned events.
  
 This integration turns abstract AI forecasts into concrete, actionable schedules – exactly the kind of smart tool that can help fleet operators reduce downtime and save costs.
  
