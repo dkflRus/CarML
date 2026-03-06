@@ -86,7 +86,7 @@ One of the most powerful aspects of CarML is its ability to plug into the REA ec
 This integration turns abstract AI forecasts into concrete, actionable schedules – exactly the kind of smart tool that can help fleet operators reduce downtime and save costs.
  
 ---
- 
+```
 📂 Repository Structure
  
 CarML/
@@ -101,6 +101,7 @@ CarML/
 ├── README.md           # This file
 ├── requirements.txt    # Python dependencies
 └── config.yaml         # Configuration for data paths, model params
+```
 ---
  
 📄 License
