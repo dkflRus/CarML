@@ -2,9 +2,9 @@ CarML – Predictive Maintenance for Vehicles
  
 A white‑box machine learning system that forecasts repair dates and helps minimise vehicle downtime.
  
-!(Python 3.8)[https://img.shields.io/badge/Python-3.8+-blue?logo=python]
-!(SciKit)[https://img.shields.io/badge/scikit--learn-latest-orange]
-!(MIT License)[https://img.shields.io/badge/License-MIT-yellow.svg]
+![Python 3.8](https://img.shields.io/badge/Python-3.8+-blue?logo=python)
+![SciKit](https://img.shields.io/badge/scikit--learn-latest-orange)
+![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)
  
 ---
  
